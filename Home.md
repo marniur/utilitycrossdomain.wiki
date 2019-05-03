@@ -8,3 +8,6 @@ On this wiki you will find the following information:
 * @time-table - Overview with relevant times during the hackathon
 * @Factsheets - The fact sheet infos from the Monday pitch
 * @Map - Map overview
+
+And here you can join the communication party:
+//slack link
