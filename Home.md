@@ -1,1 +1,10 @@
-Welcome to the utilitycrossdomain wiki!
+Welcome to the Bosch Connected Experience: Utility Cross Domain challenge!
+
+Your Hack MC - Mark Nigge-Uricher - and your Hack Coaches (@Coaches) welcome you.
+
+On this wiki you will find the following information:
+* @API - List with links to APIs
+* @add.Info - Summary of useful links 
+* @time-table - Overview with relevant times during the hackathon
+* @Factsheets - The fact sheet infos from the Monday pitch
+* @Map - Map overview
