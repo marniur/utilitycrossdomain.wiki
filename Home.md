@@ -7,6 +7,7 @@ On this wiki you will find the following information:
 * @add.Info - Summary of useful links 
 * @time-table - Overview with relevant times during the hackathon
 * @Factsheets - The fact sheet infos from the Monday pitch
+* BCX Orga - Templates for the BCX and your team
 * @Map - Map overview
 
 And here you can join the communication party:
