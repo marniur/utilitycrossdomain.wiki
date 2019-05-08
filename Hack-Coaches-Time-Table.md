@@ -1,7 +1,6 @@
-For Hack Coaches' eyes only:
+## For Hack Coaches' eyes only:
 
 ### Day 0 (May 13th)
-All Hack Coaches are available until 21h
 * ---Time------_Location_------What---
 * 18:30-18:55 _360° stage_ Welcome and Kick-off
 * 19:00-19:30 _Floor 0_    Utility Cross Domain pop-up briefing
@@ -18,9 +17,56 @@ All Hack Coaches are available until 21h
 ### Day 2 (May 15th)
 * ---Time------_Location_------What---
 * 08:00-15:00 _everywhere _flexible final hacking time
+* 09:00-16:45 _everywhere_ UCD Hack Coach support
 * 14:00-14:30 _3. Floor_ from each Hack enabler one coach to select 7 runners up for the pitches
 * 15:30-17:45 _360° stage_ BCX Internal pitches start
 * 16:45-17:10 _360° stage_ UCD pitches are on stage, @Pitching teams - be latest 15min prior to start at the stage
 * 17:45-18:30 _everywhere_ let's crush the BCW - move to the BCW Exhibition stage
 * 18:30-19:15 _BCW Exhibition Stage_ Final pitches
 * 19:15-20:00 _everywhere_ Debriefing, packing time
+
+***
+
+## Suggested Availability
+### Day 0
+All Hack Coaches are available until 21h
+
+### Day 1
+Generali:
+09:30-14:30 Stephan Weiss, Max Weber
+14:30-20:00 René Führer
+EWE/Offis:
+09:30-14:30 Justin Heinermann, Norman Ihle
+14:30-20:00 Christoph Franzius, Heinrich Klein
+openHAB:
+09:30-14:30 Patrick Fink
+14:30-20:00 Christoph Weitkamp
+Bosch SI:
+09:30-14:30 Gunnar Beister, Marianna Vladimirova, Marius Wessel, Boris Karaivanov
+14:30-20:00 Fabian Schürer, Bozhidar Karaargirov, Simon Pizonka 
+BSH:
+09:30-14:30 Yagiz Efe
+14:30-20:00 Romano Otte
+Devolo:
+09:30-14:30 Christoph July
+14:30-20:00 Maximilian Arens
+
+### Day 2
+Generali:
+09:00-13:00 René Führer, Max Weber
+13:00-16:45 Stephan Weiss
+EWE/Offis:
+09:00-13:00 Christoph Franzius, Heinrich Klein
+13:00-16:45 Justin Heinermann, Norman Ihle
+openHAB:
+09:00-13:00 Christoph Weitkamp
+13:00-16:45 Patrick Fink
+Bosch SI:
+09:00-13:00 Fabian Schürer, Bozhidar Karaargirov, Simon Pizonka
+13:00-16:45 Gunnar Beister, Marianna Vladimirova, Marius Wessel, Boris Karaivanov
+BSH:
+09:00-13:00 Romano Otte
+13:00-16:45 Yagiz Efe
+Devolo:
+09:00-13:00 Maximilian Arens
+13:00-16:45 Christoph July
