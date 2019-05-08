@@ -38,41 +38,41 @@
 All Hack Coaches are available until 21h
 
 ### Day 1
-Generali:
-09:30-14:30 Stephan Weiss, Max Weber
-14:30-20:00 René Führer
-EWE/Offis:
-09:30-14:30 Justin Heinermann, Norman Ihle
-14:30-20:00 Christoph Franzius, Heinrich Klein
-openHAB:
-09:30-14:30 Patrick Fink
-14:30-20:00 Christoph Weitkamp
-Bosch SI:
-09:30-14:30 Gunnar Beister, Marianna Vladimirova, Marius Wessel, Boris Karaivanov
-14:30-20:00 Fabian Schürer, Bozhidar Karaargirov, Simon Pizonka 
-BSH:
-09:30-14:30 Yagiz Efe
-14:30-20:00 Romano Otte
-Devolo:
-09:30-14:30 Christoph July
-14:30-20:00 Maximilian Arens
+* Generali:
+* 09:30-14:30 Stephan Weiss, Max Weber
+* 14:30-20:00 René Führer
+* EWE/Offis:
+* 09:30-14:30 Justin Heinermann, Norman Ihle
+* 14:30-20:00 Christoph Franzius, Heinrich Klein
+* openHAB:
+* 09:30-14:30 Patrick Fink
+* 14:30-20:00 Christoph Weitkamp
+* Bosch SI:
+* 09:30-14:30 Gunnar Beister, Marianna Vladimirova, Marius Wessel, Boris Karaivanov
+* 14:30-20:00 Fabian Schürer, Bozhidar Karaargirov, Simon Pizonka 
+* BSH:
+* 09:30-14:30 Yagiz Efe
+* 14:30-20:00 Romano Otte
+* Devolo:
+* 09:30-14:30 Christoph July
+* 14:30-20:00 Maximilian Arens
 
 ### Day 2
-Generali:
-09:00-13:00 René Führer, Max Weber
-13:00-16:45 Stephan Weiss
-EWE/Offis:
-09:00-13:00 Christoph Franzius, Heinrich Klein
-13:00-16:45 Justin Heinermann, Norman Ihle
-openHAB:
-09:00-13:00 Christoph Weitkamp
-13:00-16:45 Patrick Fink
-Bosch SI:
-09:00-13:00 Fabian Schürer, Bozhidar Karaargirov, Simon Pizonka
-13:00-16:45 Gunnar Beister, Marianna Vladimirova, Marius Wessel, Boris Karaivanov
-BSH:
-09:00-13:00 Romano Otte
-13:00-16:45 Yagiz Efe
-Devolo:
-09:00-13:00 Maximilian Arens
-13:00-16:45 Christoph July
+* Generali:
+* 09:00-13:00 René Führer, Max Weber
+* 13:00-16:45 Stephan Weiss
+* EWE/Offis:
+* 09:00-13:00 Christoph Franzius, Heinrich Klein
+* 13:00-16:45 Justin Heinermann, Norman Ihle
+* openHAB:
+* 09:00-13:00 Christoph Weitkamp
+* 13:00-16:45 Patrick Fink
+* Bosch SI:
+* 09:00-13:00 Fabian Schürer, Bozhidar Karaargirov, Simon Pizonka
+* 13:00-16:45 Gunnar Beister, Marianna Vladimirova, Marius Wessel, Boris Karaivanov
+* BSH:
+* 09:00-13:00 Romano Otte
+* 13:00-16:45 Yagiz Efe
+* Devolo:
+* 09:00-13:00 Maximilian Arens
+* 13:00-16:45 Christoph July
