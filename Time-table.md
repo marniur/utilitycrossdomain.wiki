@@ -1,4 +1,4 @@
-So keep this schedule in mind, while you get lost in time:
+## So keep this schedule in mind, while you get lost in time:
 
 ### Day 0 (May 13th)
 * ---Time------_Location_------What---
