@@ -11,4 +11,4 @@ On this wiki you will find the following information:
 * @Map - Map overview
 
 And here you can join the communication party:
-//slack link
+[UCD-BCX19 Slack](https://ucd-bcx19.slack.com)
