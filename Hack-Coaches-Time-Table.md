@@ -48,8 +48,8 @@ All Hack Coaches are available until 21h
 * 09:30-14:30 Patrick Fink
 * 14:30-20:00 Christoph Weitkamp
 * Bosch SI:
-* 09:30-14:30 Gunnar Beister, Marianna Vladimirova, Marius Wessel, Boris Karaivanov
-* 14:30-20:00 Fabian Schürer, Bozhidar Karaargirov, Simon Pizonka 
+* 09:30-14:30 Gunnar Beister, Marianna Vladimirova, Bozhidar Karaargirov, Boris Karaivanov
+* 14:30-20:00 Fabian Schürer, Marius Wessel, Simon Pizonka 
 * BSH:
 * 09:30-14:30 Yagiz Efe
 * 14:30-20:00 Romano Otte
@@ -68,8 +68,8 @@ All Hack Coaches are available until 21h
 * 09:00-13:00 Christoph Weitkamp
 * 13:00-16:45 Patrick Fink
 * Bosch SI:
-* 09:00-13:00 Fabian Schürer, Bozhidar Karaargirov, Simon Pizonka
-* 13:00-16:45 Gunnar Beister, Marianna Vladimirova, Marius Wessel, Boris Karaivanov
+* 09:00-13:00 Fabian Schürer, Marius Wessel, Simon Pizonka
+* 13:00-16:45 Gunnar Beister, Marianna Vladimirova, Bozhidar Karaargirov, Boris Karaivanov
 * BSH:
 * 09:00-13:00 Romano Otte
 * 13:00-16:45 Yagiz Efe
