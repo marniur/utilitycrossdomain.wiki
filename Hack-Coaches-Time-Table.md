@@ -22,7 +22,7 @@
 
 ### Day 2 (May 15th)
 * ---Time------_Location_------What---
-* 08:00-15:00 _everywhere _flexible final hacking time
+* 08:00-15:00 _everywhere_ flexible final hacking time
 * 09:00-16:45 _everywhere_ UCD Hack Coach support
 * 13:00-13:30 _3. Floor_ from each Hack enabler one coach to select 7 runners up for the pitches
 * 14:00-15:00 _everywhere_ Dr. Volkmar Denner visits
