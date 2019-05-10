@@ -2,9 +2,10 @@
 
 ### Day 0 (May 13th)
 * ---Time------_Location_------What---
-* 10:00-11.30 _UCD area_ Bosch SI alignment and update
+* 10:00-11.00 _UCD area_ Bosch SI alignment and update
+* 11:00-12:30ff _UCD area_ integration test
 * 12:30-13:30 _360° stage_ Test of opening ceremony
-* 14:30-15:30 _UCD area_ Hack coach alignment and kick-off, hand-out of T-shirts
+* 15:30-16:30 _UCD area_ Hack coach alignment and kick-off, hand-out of T-shirts
 * 18:30-18:55 _360° stage_ Welcome and Kick-off
 * 19:00-19:30 _Floor 0_    Utility Cross Domain pop-up briefing
 * 19:30-21:00 _everywhere_ UCD Hack Coach support
