@@ -18,6 +18,7 @@
 **OpenHAB**:
 * Patrick Fink
 * Christoph Weitkamp
+* Stephan Luckow
 
 **B/S/H**:
 * Romano Otte
