@@ -3,7 +3,8 @@ Welcome to the Bosch Connected Experience: Utility Cross Domain challenge!
 Your Hack MC - Mark Nigge-Uricher - and your Hack Coaches ([@Coaches](https://github.com/marniur/utilitycrossdomain/wiki/Hack-Coaches)) welcome you.
 
 On this wiki you will find the following information:
-* [@API](https://github.com/marniur/utilitycrossdomain/wiki/API) - List with links to APIs
+* [@API](https://github.com/marniur/utilitycrossdomain/wiki/API) - List with links to APIs / IPs within the local network
+* [@Docs](https://github.com/marniur/utilitycrossdomain/wiki/Docs) - List with links to relevant documentations
 * [@add. info](https://github.com/marniur/utilitycrossdomain/wiki/Additional-Information) - Summary of useful links 
 * [@time-table](https://github.com/marniur/utilitycrossdomain/wiki/Time-table) - Overview with relevant times during the hackathon
 * [@Factsheets](https://github.com/marniur/utilitycrossdomain/wiki/Factsheets) - The fact sheet infos from the Monday pitch
