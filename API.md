@@ -5,12 +5,12 @@
   * openHAB BCX Demo Server (REST API) - Hue REST Endpoint: 
 * Hue Bridge: TBD
 * Bosch
- * [Bosch Things Service](https://things.eu-1.bosch-iot-suite.com/dokuwiki/doku.php?id=dev_guide:start)
- * Bosch Grid Optimization Manager [DSI](http://217.110.190.86/DSI/apidocs/index.html); [TSM](http://217.110.190.86/TSM/apidocs/index.html)
- * Direct links to relevant DSI and TSM calls: [SET schedules](http://217.110.190.86/DSI/apidocs/resource_DeviceResource.html#resource_DeviceResource_setSchedule_PUT); [READ values](http://217.110.190.86/TSM/apidocs/resource_DataPointResource.html#resource_DataPointResource_getEntityValues_GET); [WRITE values](http://217.110.190.86/TSM/apidocs/resource_DataPointResource.html#resource_DataPointResource_insertEntityValues_PUT)
+  * [Bosch Things Service](https://things.eu-1.bosch-iot-suite.com/dokuwiki/doku.php?id=dev_guide:start)
+  * Bosch Grid Optimization Manager [DSI](http://217.110.190.86/DSI/apidocs/index.html); [TSM](http://217.110.190.86/TSM/apidocs/index.html)
+  * Direct links to relevant DSI and TSM calls: [SET schedules](http://217.110.190.86/DSI/apidocs/resource_DeviceResource.html#resource_DeviceResource_setSchedule_PUT); [READ values](http://217.110.190.86/TSM/apidocs/resource_DataPointResource.html#resource_DataPointResource_getEntityValues_GET); [WRITE values](http://217.110.190.86/TSM/apidocs/resource_DataPointResource.html#resource_DataPointResource_insertEntityValues_PUT)
 
 * EWE Congestion Simulation, via Grid Optimization Manager
 * Devolo Gateway (TBD)
 * [Amazon Echo](https://developer.amazon.com/de/docs/ask-overviews/build-skills-with-the-alexa-skills-kit.html)
 * [Here.com API](https://developer.here.com/documentation)
- * [Here.com Weather Forecasts](https://developer.here.com/documentation#weather)
+  * [Here.com Weather Forecasts](https://developer.here.com/documentation#weather)
