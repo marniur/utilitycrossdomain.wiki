@@ -10,6 +10,7 @@
 * [openHAB](https://www.openhab.org/)
   * Sites / Docs
     * [Official Documentation](https://www.openhab.org/docs/)
+    * [Development Environment setup](https://www.openhab.org/docs/developer/) 
     * [openHAB Flic Button Binding / Add-On Download & Docs](https://github.com/pfink/openhab2-flicbutton) (Flic Buttons available within the HW library in 1st floor)
   * Devices / Endpoints within BCX developer network
     * openHAB BCX Demo Server (REST API): TBD
