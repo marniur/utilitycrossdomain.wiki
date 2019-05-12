@@ -3,7 +3,7 @@
 * [openHAB](https://www.openhab.org/docs/)
   * openHAB BCX Demo Server (REST API): TBD
   * openHAB BCX Demo Server (REST API) - Hue REST Endpoint: 
-  * openHAB Flic Button Binding / Add-On (Flic Buttons available within the HW library in 1st floor): https://github.com/pfink/openhab2-flicbutton
+  * [openHAB Flic Button Binding / Add-On Download & Docs](https://github.com/pfink/openhab2-flicbutton) (Flic Buttons available within the HW library in 1st floor): 
 * Hue Bridge: TBD
 * Bosch
   * [Bosch Things Service](https://things.eu-1.bosch-iot-suite.com/dokuwiki/doku.php?id=dev_guide:start)
