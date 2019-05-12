@@ -1,8 +1,8 @@
 ## Here is the list of relevant APIs:
 
 * [openHAB](https://www.openhab.org/docs/)
- * openHAB BCX Demo Server (REST API): TBD
- * openHAB BCX Demo Server (REST API) - Hue REST Endpoint: 
+  * openHAB BCX Demo Server (REST API): TBD
+  * openHAB BCX Demo Server (REST API) - Hue REST Endpoint: 
 * Hue Bridge: TBD
 * Bosch
  * [Bosch Things Service](https://things.eu-1.bosch-iot-suite.com/dokuwiki/doku.php?id=dev_guide:start)
