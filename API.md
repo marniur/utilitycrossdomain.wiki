@@ -1,5 +1,5 @@
 ## Here is the list of relevant APIs:
-* EWE Congestion Simulation
+* EWE Congestion Simulation, via Grid Optimization Manager
 * Devolo Gateway
 * [Bosch IoT Suite](https://www.bosch-iot-suite.com/documentation/)
 * [Bosch Things Service](https://things.eu-1.bosch-iot-suite.com/dokuwiki/doku.php?id=dev_guide:start)
