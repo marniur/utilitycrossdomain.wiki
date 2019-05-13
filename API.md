@@ -11,8 +11,9 @@
 * [openHAB](https://www.openhab.org/)
   * Sites / Docs
     * [Official Documentation](https://www.openhab.org/docs/)
-    * [Development Environment setup](https://www.openhab.org/docs/developer/) 
+    * [Development Environment setup](https://www.openhab.org/docs/developer/)
     * [openHAB Flic Button Binding / Add-On Download & Docs](https://github.com/pfink/openhab2-flicbutton) (Flic Buttons available within the HW library in 1st floor)
+    * [Philips Hue Binding](https://www.openhab.org/addons/bindings/hue/)
   * Devices / Endpoints within BCX developer network
     * openHAB BCX Demo Server (REST API): TBD
     * openHAB BCX Demo Server (REST API) - Hue REST Endpoint:   
