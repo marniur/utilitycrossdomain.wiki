@@ -1,6 +1,6 @@
 ## Here is the list of relevant APIs:
 
-* Hue Bridge: TBD
+* Hue Bridge: 100.100.149.221
 * Bosch
   * [Bosch Things Service](https://things.eu-1.bosch-iot-suite.com/dokuwiki/doku.php?id=dev_guide:start)
   * [Bosch Things for BCX](http://connect.bosch-iot-suite.com/bc/x/devices)
@@ -17,7 +17,7 @@
     * [openHAB Amazon Echo Control Binding](https://www.openhab.org/addons/bindings/amazonechocontrol/)
   * Devices / Endpoints within BCX developer network
     * openHAB BCX Demo Server (REST API): https://100.100.200.201:8443/
-    * openHAB BCX Demo Server (REST API) - Hue REST Endpoint:   
+    * openHAB BCX Demo Server (REST API) - Hue REST Endpoint: E.g. https://100.100.200.201:8443/rest/items/CeilingLeft_Dimmer (fetches state. 1-99 -> On [dimming level]. 0 -> Off.)
 * [Amazon Echo](https://developer.amazon.com/de/docs/ask-overviews/build-skills-with-the-alexa-skills-kit.html)
 * [Here.com API](https://developer.here.com/documentation)
   * [Here.com Weather Forecasts](https://developer.here.com/documentation#weather)
