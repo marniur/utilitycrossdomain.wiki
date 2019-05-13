@@ -3,7 +3,8 @@
 * Hue Bridge: TBD
 * Bosch
   * [Bosch Things Service](https://things.eu-1.bosch-iot-suite.com/dokuwiki/doku.php?id=dev_guide:start)
-  * Bosch Grid Optimization Manager [DSI](http://217.110.190.86/DSI/apidocs/index.html); [TSM](http://217.110.190.86/TSM/apidocs/index.html)
+  * [Bosch Things for BCX](http://connect.bosch-iot-suite.com/bc/x/devices)
+* Bosch Grid Optimization Manager [DSI](http://217.110.190.86/DSI/apidocs/index.html); [TSM](http://217.110.190.86/TSM/apidocs/index.html)
   * Direct links to relevant DSI and TSM calls: [SET schedules](http://217.110.190.86/DSI/apidocs/resource_DeviceResource.html#resource_DeviceResource_setSchedule_PUT); [READ values](http://217.110.190.86/TSM/apidocs/resource_DataPointResource.html#resource_DataPointResource_getEntityValues_GET); [WRITE values](http://217.110.190.86/TSM/apidocs/resource_DataPointResource.html#resource_DataPointResource_insertEntityValues_PUT)
 * EWE Congestion Simulation, via Grid Optimization Manager
 * Devolo Gateway (TBD)
