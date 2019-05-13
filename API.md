@@ -21,3 +21,4 @@
 * [Amazon Echo](https://developer.amazon.com/de/docs/ask-overviews/build-skills-with-the-alexa-skills-kit.html)
 * [Here.com API](https://developer.here.com/documentation)
   * [Here.com Weather Forecasts](https://developer.here.com/documentation#weather)
+* [B/S/H Home Connect (Fridge and coffee maker)](https://developer.home-connect.com/  )
