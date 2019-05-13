@@ -16,7 +16,7 @@
     * [openHAB Philips Hue Binding](https://www.openhab.org/addons/bindings/hue/)
     * [openHAB Amazon Echo Control Binding](https://www.openhab.org/addons/bindings/amazonechocontrol/)
   * Devices / Endpoints within BCX developer network
-    * openHAB BCX Demo Server (REST API): TBD
+    * openHAB BCX Demo Server (REST API): https://100.100.200.201:8443/
     * openHAB BCX Demo Server (REST API) - Hue REST Endpoint:   
 * [Amazon Echo](https://developer.amazon.com/de/docs/ask-overviews/build-skills-with-the-alexa-skills-kit.html)
 * [Here.com API](https://developer.here.com/documentation)
