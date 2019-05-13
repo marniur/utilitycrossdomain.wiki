@@ -7,7 +7,7 @@ On this wiki you will find the following information:
 * [@Docs](https://github.com/marniur/utilitycrossdomain/wiki/Docs) - List with links to relevant documentations
 * [@add. info](https://github.com/marniur/utilitycrossdomain/wiki/Additional-Information) - Summary of useful links 
 * [@time-table](https://github.com/marniur/utilitycrossdomain/wiki/Time-table) - Overview with relevant times during the hackathon
-* [@Factsheets](https://github.com/marniur/utilitycrossdomain/wiki/Factsheets) - The fact sheet infos from the Monday pitch
+* [@Factsheets](https://github.com/marniur/utilitycrossdomain/wiki/Factsheets-and-Pop-up-Briefes) - The fact sheet infos from the Monday's pop-up brief
 * [@BCX Orga](https://github.com/marniur/utilitycrossdomain/wiki/BCX-Organizational) - Templates for the BCX and your team
 * [@Map](https://github.com/marniur/utilitycrossdomain/wiki/Venue-Map) - Map overview
 
