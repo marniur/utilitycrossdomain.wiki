@@ -23,6 +23,7 @@
 **B/S/H**:
 * Romano Otte
 * Yagiz Efe
+* Tomasz Wrona
 
 **HERE**:
 * Dylan Babbs
