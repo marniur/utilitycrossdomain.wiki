@@ -16,7 +16,11 @@ Criteria are
 * Technical Brilliance
 * Business Creativity
 
-Post us your pptx and additional movie to the slack channel [#postyourpitch](https://ucd-bcx19.slack.com/messages/CJNKBA15K/?)
+Post us your pptx and additional movie to the slack channel [#postyourpitch](https://ucd-bcx19.slack.com/messages/CJNKBA15K/?) Post it by 11.50am!
+
+What to bring/ prepare for the pitch:
+* Prepare a pptx or movie or both
+* If you have a transportable IoT gadget, bring it along and show it during your pitch
 
 Here infos on the format:
 * pptx format 16:9
