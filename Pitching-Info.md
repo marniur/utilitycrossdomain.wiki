@@ -3,8 +3,9 @@
 From our UCD Teams, the Hack coaches will select 7 pitching teams.
 
 * Per Hack challenge 20min are planned. 
-* For the pitch you have 100sec, followed by 50sec Q&A.
+* For the BCX pitch you have 100sec, followed by 50sec Q&A.
 * There will be one winner from the 7 pitching teams, who will carry on to the finals.
+* For the BCW pitch you have 100sec, followed by 200sec Q&A.
 
 
 ***
