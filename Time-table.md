@@ -9,7 +9,7 @@
 
 ### Day 1 (May 14th)
 * ---Time------_Location_------What---
-* 08:00-24:00 _everywhere _flexible hacking time
+* 08:00-24:00 _everywhere_ flexible hacking time
 * 09:00-09:30 _5.Floor UCD area_ Hackers market, match-making with open hackers
 * 09:30-20:00 _everywhere_ UCD Hack Coach support
 * 10:00-10:20 _360° stage_ Recap Utility Cross Domain pop-up briefing
@@ -19,7 +19,8 @@
 
 ### Day 2 (May 15th)
 * ---Time------_Location_------What---
-* 08:00-15:00 _everywhere _flexible final hacking time
+* 08:00-15:00 _everywhere_ flexible final hacking time
+* 12:00-13:00 _UCD Kitchen_ Pre-pitch time  
 * 12:00-14:00 Lunch, remember it, afterwards your occupied enjoying the pitches!
 * 15:30-17:45 _360° stage_ BCX Internal pitches start
 * 16:45-17:10 _360° stage_ UCD pitches are on stage, @Pitching teams - be latest 15min prior to start at the stage
