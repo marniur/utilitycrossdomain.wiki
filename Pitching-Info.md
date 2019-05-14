@@ -11,3 +11,10 @@ Criteria are
 * Business Creativity
 
 Post us your pptx and additional movie to the slack channel [#postyourpitch](https://ucd-bcx19.slack.com/messages/CJNKBA15K/?)
+
+Here infos on the format:
+* pptx format 16:9
+* please submit embedded videos attionally as .mov
+* mov format 16:9
+* codec: h264 (standard android and iOS)
+* framerate 50p
