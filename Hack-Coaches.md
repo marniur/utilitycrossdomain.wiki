@@ -15,7 +15,7 @@
 * Christoph July
 * Maximillian Arens
 
-**OpenHAB**:
+**openHAB**:
 * Patrick Fink
 * Christoph Weitkamp
 * Stephan Luckow
