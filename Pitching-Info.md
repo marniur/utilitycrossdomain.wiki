@@ -6,6 +6,12 @@ From our UCD Teams, the Hack coaches will select 7 pitching teams.
 * For the pitch you have 100sec, followed by 50sec Q&A.
 * There will be one winner from the 7 pitching teams, who will carry on to the finals.
 
+
+***
+on Day 2 (Wednesday) from 12:00-13:00 we do a prepitch at UCD kitchen
+***
+
+
 Criteria are
 * Technical Brilliance
 * Business Creativity
