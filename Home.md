@@ -3,6 +3,7 @@ Welcome to the Bosch Connected Experience: Utility Cross Domain challenge!
 Your Hack MC - Mark Nigge-Uricher - and your Hack Coaches ([@Coaches](https://github.com/marniur/utilitycrossdomain/wiki/Hack-Coaches)) welcome you.
 
 On this wiki you will find the following information:
+* [@PitchInfo](https://github.com/marniur/utilitycrossdomain/wiki/Pitching-Info)
 * [@API](https://github.com/marniur/utilitycrossdomain/wiki/API) - List with links to APIs / IPs within the local network of the BCX
 * [@Docs](https://github.com/marniur/utilitycrossdomain/wiki/Docs) - List with links to relevant documentations
 * [@add. info](https://github.com/marniur/utilitycrossdomain/wiki/Additional-Information) - Summary of useful links 
