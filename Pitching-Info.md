@@ -1,0 +1,13 @@
+## Here you find some info for the pitches
+
+From our UCD Teams, the Hack coaches will select 7 pitching teams.
+
+* Per Hack challenge 20min are planned. 
+* For the pitch you have 100sec, followed by 50sec Q&A.
+* There will be one winner from the 7 pitching teams, who will carry on to the finals.
+
+Criteria are
+* Technical Brilliance
+* Business Creativity
+
+Post us your pptx and additional movie to the slack channel [#postyourpitch](https://ucd-bcx19.slack.com/messages/CJNKBA15K/?)
