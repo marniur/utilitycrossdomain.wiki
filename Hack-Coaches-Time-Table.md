@@ -24,7 +24,7 @@
 * ---Time------_Location_------What---
 * 08:00-15:00 _everywhere_ flexible final hacking time
 * 09:00-16:45 _everywhere_ UCD Hack Coach support
-* 12:00-13:00 UCD Kitchen Pre-pitch time
+* 12:00-13:00 _UCD Kitchen_ Pre-pitch time
 * 13:00-13:30 _3. Floor_ from each Hack enabler one coach to select 7 runners up for the pitches
 * 14:00-15:00 _everywhere_ Dr. Volkmar Denner visits
 * 15:30-17:45 _360° stage_ BCX Internal pitches start
