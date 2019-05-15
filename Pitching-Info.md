@@ -31,7 +31,7 @@ Here infos on the format:
 * framerate 50p
 
 ### Time-schedule for prepitch:
-1. 12:00-12:05 LYNX
+1. 12:00-12:05 DisGrid
 2. 12:05-12:10 WeMaLa
 3. 12:10-12:15 Charging Pass
 4. 12:15-12-20 Team SYS
