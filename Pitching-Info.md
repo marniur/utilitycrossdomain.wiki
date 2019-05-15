@@ -37,8 +37,8 @@ Here infos on the format:
 4. 12:15-12-20 Team SYS
 5. 12:20-12:25 Flame Killer
 6. 12:25-12:30 Tormesh
-7. 12:30-12:35 kW Currency
-8. 12:35-12:40 Shakti
-9. 12:40-12:45 Lucid Cane
-10. 12:45-12:50 SafeHomeAnalytics
-11. 12:50-12:55 HoldD'Mold
+7. 12:30-12:35 Shakti
+8. 12:35-12:40 Lucid Cane
+9. 12:40-12:45 SafeHomeAnalytics
+10. 12:45-12:50 HoldD'Mold
+11. 12:50-12:55 Maybe Utility Random
