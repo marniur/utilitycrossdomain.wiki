@@ -33,7 +33,7 @@ Here infos on the format:
 ### Time-schedule for prepitch:
 1. 12:00-12:05 DisGrid
 2. 12:05-12:10 WeMaLa
-3. 12:10-12:15 Charging Pass
+3. 12:10-12:15 InCharge
 4. 12:15-12-20 Team SYS
 5. 12:20-12:25 Flame Killer
 6. 12:25-12:30 Tormesh
